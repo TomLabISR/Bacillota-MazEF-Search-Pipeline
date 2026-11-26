@@ -1,5 +1,7 @@
 # MazEF Operon Detection Pipeline
 
+[![DOI](https://img.shields.io/badge/DOI-10.6084%2Fm9.figshare.35130202-blue)](https://doi.org/10.6084/m9.figshare.35130202)
+
 Reproducible pipeline for identifying MazEF toxin-antitoxin operon systems across 3,362 *Bacillota* genomes.
 
 ## Overview
